@@ -1,0 +1,1 @@
+clouds are passive entities that do nothing in the game. they just add some realism into the game. 
