@@ -1,0 +1,1 @@
+coffee is an aesthetic element introduced in v1.3 SE.
